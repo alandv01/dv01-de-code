@@ -1,0 +1,7 @@
+loan_challenge:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: challenge.duckdb
+      threads: 4

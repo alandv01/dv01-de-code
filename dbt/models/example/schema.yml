@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_job_a_remit_files
+    description: Every job_a remit file, with the period and delivery date parsed from the file name.
+    columns:
+      - name: Loan_Number
+        tests: [not_null]
+      - name: period
+        tests: [not_null]
+      - name: delivered
+        tests: [not_null]

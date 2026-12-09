@@ -1,0 +1,14 @@
+name: loan_challenge
+version: "1.0.0"
+profile: loan_challenge
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+vars:
+  data_dir: "../data"
+
+models:
+  loan_challenge:
+    +materialized: table
