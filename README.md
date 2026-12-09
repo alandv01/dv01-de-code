@@ -1,6 +1,6 @@
 # Data Engineer code challenge: loan performance pipeline
 
-Thanks for taking the time to do this. It is modeled on the work the team does every day: taking
+Thanks for taking the time to do this. It is modeled on the work the team does: taking
 monthly loan files from trustees, each in its own layout, and turning them into one clean table that
 analysts can query.
 
